@@ -50,6 +50,7 @@ _TBD — Category placeholder for future skills._
 | Skill | Description |
 | --- | --- |
 | [`last30days`](skills/search-and-research/last30days/SKILL.md) | Research recent public discussion across Reddit, Hacker News, GitHub, X, YouTube, Polymarket, and similar sources, then synthesize engagement-ranked findings into a grounded brief. |
+| [`healthvietnam-medical-guides`](skills/search-and-research/healthvietnam-medical-guides/SKILL.md) | Look up evidence-based medical guides, ICD-10/WHO ATC hubs, and 16 core WHO Asia-Pacific clinical calculators via Health Vietnam's zero-auth remote MCP (`CC BY 4.0`, upstream [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)). |
 
 #### Marketing & Sales
 
